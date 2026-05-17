@@ -1,0 +1,36 @@
+.d1{
+    font-size: xx-large;
+    width: 5000px;
+    position: absolute;
+    top: 50px;
+    left: 530px;
+    writing-mode: horizontal-lr;
+    color: aliceblue;
+}
+.pc11{
+    font-size: xx-large;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 200px;
+    left: 400px;
+    text-decoration: none;
+}
+.pc22{
+    font-size: xx-large;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 200px;
+    left: 800px;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+}
+body{
+    background-color: rgb(64, 64, 148);
+} 
+h1{
+    color: #ae00ff;
+}

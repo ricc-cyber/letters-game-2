@@ -1,0 +1,26 @@
+h1{
+    font-size: xx-large;
+    width: 5000px;
+    position: absolute;
+    top: 100px;
+    left: 670px;
+    writing-mode: horizontal-lr;
+    color: aliceblue;
+}
+body{
+    background-color: rgb(194, 7, 7);
+}
+.pc11{
+    font-size: xx-large;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 240px;
+    left:640px;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+    font-size: x-large;
+    color: rgb(97, 5, 5);
+}
